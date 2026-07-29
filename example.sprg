@@ -1,0 +1,26 @@
+print("=== Sprig Calculator ===")
+
+var:String again = "yes"
+while again = "yes":
+    var:Int a = to_int(input("First number: "))
+    var:String op = input("Operation (+, -, *, /): ")
+    var:Int b = to_int(input("Second number: "))
+
+    if op = "+":
+        print(vars"{a} + {b} = {a + b}")
+    elif op = "-":
+        print(vars"{a} - {b} = {a - b}")
+    elif op = "*":
+        print(vars"{a} * {b} = {a * b}")
+    elif op = "/":
+        if b = 0:
+            print("Error: cannot divide by zero")
+        else:
+            print(vars"{a} / {b} = {a / b}")
+    else:
+        print(vars"Unknown operation: {op}")
+
+    again = input("Go again? (yes/no): ")
+
+print("Goodbye!")
+

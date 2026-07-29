@@ -1,0 +1,30 @@
+# Sprig syntax-highlighting demo — touches every token category
+const:Int MAX_SCORE = 100
+var:String myname = "Youssef"
+var:Bool active = True
+var:List nums = [1, 2, 3, 4]
+var:Dict user = {
+    "name": "Yehya",
+    "age": 30
+}
+
+func factorial(n):
+    if n <= 1:
+        return 1
+    return n * factorial(n - 1)
+
+var:Int i = 0
+while i < 5:
+    print(vars"i = {i}, i%2 = {i % 2}")
+    i += 1
+
+for x in nums:
+    if x GREATER_THAN 2:
+        print(vars"{x} is big")
+    elif x IS 1:
+        print("one")
+    else:
+        print("small")
+
+print(vars"Hello {myname}, your factorial(5) is {factorial(5)}")
+print(!MAX_SCORE)  # trailing comment too
